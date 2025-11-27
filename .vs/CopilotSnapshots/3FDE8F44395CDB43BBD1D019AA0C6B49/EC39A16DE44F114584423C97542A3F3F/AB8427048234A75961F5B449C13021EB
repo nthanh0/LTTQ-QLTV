@@ -1,0 +1,228 @@
+﻿# Hệ thống Quản lý Thư viện (Library Management System)
+
+## Tổng quan
+Ứng dụng WinForms .NET 8 quản lý thư viện với đầy đủ chức năng mượn/trả sách, quản lý độc giả, kho sách và báo cáo.
+
+## Yêu cầu hệ thống
+- .NET 8 SDK
+- SQL Server (2019 trở lên)
+- Visual Studio 2022 (khuyến nghị)
+
+## Cài đặt
+
+### 1. Tạo cơ sở dữ liệu
+1. Mở SQL Server Management Studio
+2. Chạy file `db.sql` và `sample_data.sql` để tạo database LibraryDB với dữ liệu mẫu
+
+### 2. Cấu hình Connection String
+Mở file `DAL/DatabaseHelper.cs` và chỉnh sửa connection string nếu cần:
+```csharp
+private static string connectionString = "Server=localhost;Database=LibraryDB;Integrated Security=true;TrustServerCertificate=True;
+```
+
+### 3. Chạy ứng dụng
+- Mở solution trong Visual Studio 2022
+- Build và Run (F5)
+
+## Tài khoản đăng nhập mẫu
+
+### Tài khoản Admin
+- Username: `admin`
+- Password: `admin@123`
+- Quyền: Toàn quyền hệ thống
+
+### Tài khoản Thủ thư
+- Username: `thu.huong`
+- Password: `123`
+- Quyền: Mượn/trả sách, quản lý độc giả
+
+### Tài khoản Quản lý kho
+- Username: `van.minh`
+- Password: `123`
+- Quyền: Quản lý kho sách, nhập sách
+
+### Tài khoản Sinh viên
+- Username: `huy.pq.22` hoặc `kiet.ht.21`
+- Password: `123`
+- Quyền: Xem thông tin cá nhân
+
+## Tính năng chính
+
+### 1. Hệ thống & Đăng nhập
+- ✅ Đăng nhập với mã hóa SHA2_512 + Salt
+- ✅ Đổi mật khẩu
+- ✅ Quản lý phiên làm việc
+- ✅ Dashboard với thống kê real-time và các nút tương tác
+
+### 2. Quản lý Danh mục
+- ✅ Thể loại sách
+- ✅ Tác giả
+- ✅ Nhà xuất bản
+- ✅ Khoa/Phòng ban
+
+### 3. Quản lý Sách
+- ✅ Quản lý đầu sách (Book Titles)
+- ✅ Quản lý kho sách - bản sao vật lý (Book Copies)
+- ✅ Tìm kiếm nâng cao
+- ✅ Mã sách tự động sinh (S00001, S00002...)
+
+### 4. Quản lý Độc giả
+- ✅ CRUD thông tin độc giả
+- ✅ Mã độc giả tự động sinh (DG00001, DG00002...)
+- ✅ Phân loại theo loại độc giả (SV, GV, CBCNV...)
+- ✅ Lịch sử mượn trả
+- ✅ Chọn độc giả khi có nhiều kết quả trùng tên
+
+### 5. Mượn/Trả sách (F1/F2)
+- ✅ Mượn sách với Table-Valued Parameter
+- ✅ Quét mã vạch (Barcode Scanner support)
+- ✅ Trigger tự động kiểm tra trạng thái
+- ✅ Trả sách với tính năng thông minh:
+  - Tự động tính tiền phạt quá hạn
+  - Cập nhật tình trạng sách (Bảo trì/Mất/Sẵn sàng)
+- ✅ Chặn mượn sách đang được mượn (Double Booking Prevention)
+- ✅ Giới hạn mượn tối đa 5 cuốn/độc giả
+
+### 6. Báo cáo
+- ✅ Sách quá hạn
+- ✅ Tình trạng kho
+- ✅ Thống kê dashboard
+
+## Kiến trúc
+
+### Layer Architecture
+```
+LTTQ-QLTV/
+├── DAL/                    # Data Access Layer
+│   └── DatabaseHelper.cs   # ADO.NET helper
+├── Models/                 # Entity Models
+│   ├── Account.cs
+│   ├── Reader.cs
+│   ├── BookTitle.cs
+│   ├── BookCopy.cs
+│   ├── Loan.cs
+│   └── MasterData.cs
+├── BLL/                    # Business Logic Layer
+│   ├── AuthService.cs
+│   ├── ReaderService.cs
+│   ├── BookService.cs
+│   ├── LoanService.cs
+│   └── MasterDataService.cs
+├── Forms/                  # Presentation Layer
+│   ├── LoginForm.cs
+│   ├── MainForm.cs
+│   ├── ReaderManagementForm.cs
+│   ├── BorrowBookForm.cs
+│   ├── ReturnBookForm.cs
+│   ├── ReaderPickerForm.cs      # NEW: Chọn độc giả khi trùng tên
+│   ├── DashboardButton.cs       # NEW: Nút tương tác trên dashboard
+│   └── ... (các form khác)
+├── Utilities/
+│   └── SessionManager.cs   # Session management
+└── Program.cs
+```
+
+### Database Features
+- ✅ Computed Columns (Mã tự động)
+- ✅ Triggers (Nghiệp vụ mượn/trả)
+- ✅ Stored Procedures (TVP support)
+- ✅ Views (Làm phẳng dữ liệu)
+- ✅ Indexes (Tối ưu tìm kiếm)
+
+## Phím tắt
+- **F1**: Mở màn hình Mượn sách
+- **F2**: Mở màn hình Trả sách
+- **F3**: Mở màn hình Quản lý Phiếu mượn
+- **Enter**: Xác nhận tìm kiếm/Thêm sách vào giỏ
+
+## Lưu ý kỹ thuật
+
+### Password Hashing
+Hệ thống sử dụng SHA2_512 với Salt (GUID) để bảo mật mật khẩu:
+```csharp
+PasswordHash = HASHBYTES('SHA2_512', Password + Salt)
+```
+
+### Table-Valued Parameters
+Sử dụng TVP để truyền nhiều sách trong 1 giao dịch mượn:
+```csharp
+DataTable dtLoanItems = new DataTable();
+dtLoanItems.Columns.Add("CopyId", typeof(int));
+dtLoanItems.Columns.Add("ExpiredDate", typeof(DateTime));
+dtLoanItems.Columns.Add("LoanConditionId", typeof(int));
+
+SqlParameter paramItems = new SqlParameter("@LoanItemsList", SqlDbType.Structured);
+paramItems.TypeName = "dbo.udt_LoanItems";
+paramItems.Value = dtLoanItems;
+```
+
+### Trigger Logic
+**Mượn sách**: Tự động kiểm tra trạng thái và chặn nếu không phải "Sẵn sàng"
+**Trả sách**: Tự động cập nhật:
+- Mất → Đã mất
+- Rách nát/Hư nặng → Bảo trì
+- Các trường hợp khác → Sẵn sàng
+
+### Windows Forms Designer Support
+
+**✅ TẤT CẢ FORMS ĐÃ HỖ TRỢ DESIGNER**
+
+Các form đã được refactor hoàn toàn để hỗ trợ Visual Studio Designer:
+
+#### Forms hỗ trợ Designer
+- ✅ **BorrowBookForm** - Mượn sách
+- ✅ **ReturnBookForm** - Trả sách  
+- ✅ **ReaderPickerForm** - Chọn độc giả
+- ✅ **DashboardButton** - User control cho dashboard
+- ✅ **LoginForm** - Đăng nhập
+- ✅ **MainForm** - Form chính
+
+#### Cấu trúc Form
+Mỗi form có 3 files:
+1. **`FormName.cs`** - Business logic
+2. **`FormName.Designer.cs`** - UI layout (Designer)
+3. **`FormName.resx`** - Resources
+
+#### Cách mở Form trong Designer
+1. **Solution Explorer** → Right-click vào form (`.cs`)
+2. Chọn **"View Designer"** hoặc `Shift+F7`
+3. Designer sẽ hiển thị UI đầy đủ
+
+#### Lưu ý khi chỉnh sửa trong Designer
+- ⚠️ **KHÔNG chỉnh sửa** vùng `#region Windows Form Designer generated code` trong Designer.cs
+- ✅ **CÓ THỂ** thêm controls mới bằng Toolbox
+- ✅ **CÓ THỂ** thay đổi properties trong Properties window
+- ✅ **CÓ THỂ** di chuyển/resize controls
+
+#### Nếu Designer không hiển thị đúng
+1. **Clean Solution**: Build → Clean Solution
+2. **Rebuild**: Build → Rebuild Solution (`Ctrl+Shift+B`)
+3. **Restart Visual Studio**
+4. Nếu vẫn không được, xóa thư mục `bin` và `obj`, sau đó rebuild
+
+#### Quy tắc đặt tên controls
+- `txt` - TextBox (ví dụ: `txtUsername`)
+- `btn` - Button (ví dụ: `btnLogin`)
+- `lbl` - Label (ví dụ: `lblTitle`)
+- `dgv` - DataGridView (ví dụ: `dgvReaders`)
+- `cbo` - ComboBox (ví dụ: `cboLoanCondition`)
+- `dtp` - DateTimePicker (ví dụ: `dtpExpiredDate`)
+
+## Mở rộng tương lai
+- [ ] Export báo cáo Excel
+- [ ] Gửi email nhắc nhở quá hạn
+- [ ] Tích hợp máy quét vân tay
+- [ ] Mobile app cho độc giả
+- [ ] API RESTful
+- [ ] Thống kê nâng cao với biểu đồ
+
+### Runtime Errors
+**Lỗi**: Connection string error
+**Giải pháp**: Kiểm tra SQL Server đang chạy và connection string trong `App.config`
+
+## Tác giả
+Hệ thống Quản lý Thư viện - LTTQ-QLTV
+Phát triển trên .NET 8.0 & SQL Server
+
+## License
+Educational Project - UTC (University of Transport and Communications)

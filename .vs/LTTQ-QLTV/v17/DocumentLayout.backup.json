@@ -1,0 +1,339 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\kich_ban_phan_2_do_van_duc.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:kich_ban_phan_2_do_van_duc.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\kich_ban_phan_3_hoang_phu_dung.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:kich_ban_phan_3_hoang_phu_dung.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\kich_ban_phan_1_vu_nhat_thanh.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:kich_ban_phan_1_vu_nhat_thanh.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\kich_ban_video_demo.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:kich_ban_video_demo.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\sample_data.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:sample_data.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\forms\\bookcopymanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:forms\\bookcopymanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\forms\\bookcopymanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:forms\\bookcopymanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\forms\\bookcopymanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:forms\\bookcopymanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\forms\\categorymanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:forms\\categorymanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\forms\\bookmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:forms\\bookmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\forms\\readermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:forms\\readermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\forms\\authormanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:forms\\authormanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\forms\\publishermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:forms\\publishermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\forms\\departmentmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:forms\\departmentmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\forms\\loanmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:forms\\loanmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|c:\\users\\vpc\\downloads\\lttq-qltv-main (1)\\lttq-qltv-main\\sample_data.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{731AB32A-621B-4EEA-AF9B-652B5CC0BC88}|LTTQ-QLTV.csproj|solutionrelative:sample_data.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KICH_BAN_PHAN_3_HOANG_PHU_DUNG.md",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\KICH_BAN_PHAN_3_HOANG_PHU_DUNG.md",
+              "RelativeDocumentMoniker": "KICH_BAN_PHAN_3_HOANG_PHU_DUNG.md",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\KICH_BAN_PHAN_3_HOANG_PHU_DUNG.md",
+              "RelativeToolTip": "KICH_BAN_PHAN_3_HOANG_PHU_DUNG.md",
+              "ViewState": "AgIAAMwBAAAAAAAAAAAAAPkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-27T11:48:00.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KICH_BAN_PHAN_2_DO_VAN_DUC.md",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\KICH_BAN_PHAN_2_DO_VAN_DUC.md",
+              "RelativeDocumentMoniker": "KICH_BAN_PHAN_2_DO_VAN_DUC.md",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\KICH_BAN_PHAN_2_DO_VAN_DUC.md",
+              "RelativeToolTip": "KICH_BAN_PHAN_2_DO_VAN_DUC.md",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAAAC8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-27T11:45:17.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KICH_BAN_PHAN_1_VU_NHAT_THANH.md",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\KICH_BAN_PHAN_1_VU_NHAT_THANH.md",
+              "RelativeDocumentMoniker": "KICH_BAN_PHAN_1_VU_NHAT_THANH.md",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\KICH_BAN_PHAN_1_VU_NHAT_THANH.md",
+              "RelativeToolTip": "KICH_BAN_PHAN_1_VU_NHAT_THANH.md",
+              "ViewState": "AgIAAEcBAAAAAAAAAAAAAFkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-27T11:43:17.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T11:25:37.686Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KICH_BAN_VIDEO_DEMO.md",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\KICH_BAN_VIDEO_DEMO.md",
+              "RelativeDocumentMoniker": "KICH_BAN_VIDEO_DEMO.md",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\KICH_BAN_VIDEO_DEMO.md",
+              "RelativeToolTip": "KICH_BAN_VIDEO_DEMO.md",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-27T11:25:00.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "sample_data.sql ",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\sample_data.sql",
+              "RelativeDocumentMoniker": "sample_data.sql",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\sample_data.sql",
+              "RelativeToolTip": "sample_data.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-27T10:55:01.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\BookManagementForm.cs",
+              "RelativeDocumentMoniker": "Forms\\BookManagementForm.cs",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\BookManagementForm.cs",
+              "RelativeToolTip": "Forms\\BookManagementForm.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:04:53.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\CategoryManagementForm.cs",
+              "RelativeDocumentMoniker": "Forms\\CategoryManagementForm.cs",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\CategoryManagementForm.cs",
+              "RelativeToolTip": "Forms\\CategoryManagementForm.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:04:16.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookCopyManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\BookCopyManagementForm.cs",
+              "RelativeDocumentMoniker": "Forms\\BookCopyManagementForm.cs",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\BookCopyManagementForm.cs",
+              "RelativeToolTip": "Forms\\BookCopyManagementForm.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:03:41.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookCopyManagementForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\BookCopyManagementForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\BookCopyManagementForm.Designer.cs",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\BookCopyManagementForm.Designer.cs",
+              "RelativeToolTip": "Forms\\BookCopyManagementForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:03:09.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookCopyManagementForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\BookCopyManagementForm.cs",
+              "RelativeDocumentMoniker": "Forms\\BookCopyManagementForm.cs",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\BookCopyManagementForm.cs [Design]",
+              "RelativeToolTip": "Forms\\BookCopyManagementForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:01:55.747Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReaderManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\ReaderManagementForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ReaderManagementForm.cs",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\ReaderManagementForm.cs",
+              "RelativeToolTip": "Forms\\ReaderManagementForm.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:05:23.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoanManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\LoanManagementForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoanManagementForm.cs",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\LoanManagementForm.cs",
+              "RelativeToolTip": "Forms\\LoanManagementForm.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:06:57.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DepartmentManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\DepartmentManagementForm.cs",
+              "RelativeDocumentMoniker": "Forms\\DepartmentManagementForm.cs",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\DepartmentManagementForm.cs",
+              "RelativeToolTip": "Forms\\DepartmentManagementForm.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:06:32.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PublisherManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\PublisherManagementForm.cs",
+              "RelativeDocumentMoniker": "Forms\\PublisherManagementForm.cs",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\PublisherManagementForm.cs",
+              "RelativeToolTip": "Forms\\PublisherManagementForm.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:06:09.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthorManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\AuthorManagementForm.cs",
+              "RelativeDocumentMoniker": "Forms\\AuthorManagementForm.cs",
+              "ToolTip": "C:\\Users\\vpc\\Downloads\\LTTQ-QLTV-main (1)\\LTTQ-QLTV-main\\Forms\\AuthorManagementForm.cs",
+              "RelativeToolTip": "Forms\\AuthorManagementForm.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:05:47.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

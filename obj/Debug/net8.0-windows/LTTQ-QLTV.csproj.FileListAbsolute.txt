@@ -1,0 +1,102 @@
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.exe
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.dll.config
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.deps.json
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.runtimeconfig.json
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.pdb
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.csproj.AssemblyReference.cache
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Form1.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.AuthorDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.AuthorManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.BookCopyDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.BookCopyManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.BookDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.BookManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.BorrowBookForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.CategoryDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.CategoryManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.DepartmentDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.DepartmentManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.InventoryReportForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.LoanManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.LoginForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.MainForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.PublisherDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.PublisherManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.ReaderDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.ReaderManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.ReaderPickerForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.ReturnBookForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.csproj.GenerateResource.cache
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.AssemblyInfoInputs.cache
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.AssemblyInfo.cs
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.csproj.CoreCompileInputs.cache
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.csproj.Up2Date
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\refint\LTTQ-QLTV.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.pdb
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.genruntimeconfig.cache
+C:\Users\vpc\Downloads\LTTQ-QLTV-main\LTTQ-QLTV-main\obj\Debug\net8.0-windows\ref\LTTQ-QLTV.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.exe
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.dll.config
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.deps.json
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.runtimeconfig.json
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\LTTQ-QLTV.pdb
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.csproj.AssemblyReference.cache
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Form1.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.AuthorDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.AuthorManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.BookCopyDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.BookCopyManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.BookDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.BookManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.BorrowBookForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.CategoryDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.CategoryManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.DepartmentDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.DepartmentManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.InventoryReportForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.LoanManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.LoginForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.MainForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.PublisherDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.PublisherManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.ReaderDetailForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.ReaderManagementForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.ReaderPickerForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ_QLTV.Forms.ReturnBookForm.resources
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.csproj.GenerateResource.cache
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.AssemblyInfoInputs.cache
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.AssemblyInfo.cs
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.csproj.CoreCompileInputs.cache
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.csproj.Up2Date
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\refint\LTTQ-QLTV.dll
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.pdb
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\LTTQ-QLTV.genruntimeconfig.cache
+C:\Users\vpc\Downloads\LTTQ-QLTV-main (1)\LTTQ-QLTV-main\obj\Debug\net8.0-windows\ref\LTTQ-QLTV.dll
